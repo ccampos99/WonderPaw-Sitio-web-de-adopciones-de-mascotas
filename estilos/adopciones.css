@@ -1,0 +1,289 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color: #2d343c;
+}
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.header {
+    background-image: linear-gradient( 
+        rgba(0,0,0,0.2),
+        rgba(0,0,0,0.2)),
+        url(../img/adop.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    min-height: 70vh;
+}
+
+.menu {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.menu .navbar ul li {
+    position: relative;
+    float: left;
+}
+
+.menu .navbar ul li a {
+    font-size:18px;
+    padding: 20px;
+    color: #ffffff;
+    display: block;
+    font-weight: 600;
+    margin-left: 80px;
+    
+}
+
+.menu .navbar ul li a:hover{
+    color: #f35200;
+}
+
+#menu {
+    display: none;
+}
+.menu-icono{
+    width: 25px;
+}
+.menu label {
+    cursor: pointer;
+    display: none;
+}
+
+.header-txt {
+    padding: 0 200px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.header-txt h1{
+    font-size: 70px;
+    line-height: 80px;
+    color: #ffffff;
+    margin-bottom: 70px;
+}
+.header-txt p {
+    font-size: 16px;
+    color: #ecebeb;
+    margin-bottom: 20px;
+}
+.icons {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+    padding: 10px;
+}
+
+.icon img{
+    width: 30px;
+}
+
+.main {
+    display: flex;
+}
+
+aside {
+    width: 27%;
+    padding: 20px;
+    background-color: #2d343c;
+}
+aside h3 {
+    padding: 20px 0px;
+}
+
+.section {
+    width: 55%;
+    padding: 35px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    background-color: rgb(230, 175, 175);
+    background-image: url(../img/fonditop.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.section figure {
+    width: 30%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 1px solid none;
+}
+
+.section figure p {
+    text-align: center;
+    font-size: 12px;
+    font-weight: 700;
+    color: #ecebeb;
+}
+
+.section figure h2{
+    color: #ecebeb;
+    font-weight: 550;
+    font-size: medium;
+    text-align: center;
+}
+
+.section figure h3{
+    color: #e9cfcf;
+    font-weight: 550;
+    font-size: 14px;
+    text-align: center;
+}
+
+
+.section figure h4{
+    color: #ddc1c1;
+    font-weight: 550;
+    font-size: 14px;
+    text-align:center;
+}
+
+
+
+.section figure img {
+    width: 50%;
+    height: 180px;
+    margin: 0px auto;
+    margin-bottom: 20px;
+    display: block;
+    transition-property: all;
+    transition-duration: 1000ms;
+    transition-timing-function: ease;
+    transition-delay: 100ms;
+}
+.section figure img:hover{
+    border: none;
+    width: 274px;
+    height: 360px;
+}
+.section figure h1 {
+    margin: 10px;
+    text-align: center;
+    color: #ecebeb;
+    font-family: 'Poppins', sans-serif;
+}
+
+aside img {
+    width: 100%;
+	margin: 20px auto;
+	display: block;
+    border: 2px solid;
+
+}
+
+.aside1 hr {
+    color: #ecebeb;
+}
+
+.aside1 h1{
+    color: #ecebeb;
+    font-weight: 550;
+ 
+    text-align:center;
+
+}
+.aside1 h3{
+    color: #ddc1c1;
+    font-weight: 550;
+ font-size: 15px;
+    text-align:center;
+
+}
+
+.aside1 video {
+    width: 100%;
+	margin: 20px auto;
+	display: block;
+    border-radius:10%;
+}
+
+.services {
+    margin-top: 10px;
+    padding: 20px 0;
+    background-color: #ebeff1;
+    text-align: center;
+}
+
+.services h2 {
+    color: #2d343c;
+}
+
+
+
+.service {
+    background-color: #ffffff;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    padding: 15px;
+    justify-content: center;
+
+}
+
+.service h3 {
+    font-size: 20px;
+    color: #2d343c;
+    margin-bottom: 10px;
+}
+
+.service hr {
+    width: 1260px;
+    border: 2px solid #f35200;
+}
+
+.service p {
+    font-size: 16px;
+    color: #575757;
+    margin-top: 15px;
+}
+
+.footer {
+    padding: 50px 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.link h3 {
+    color: #ffffff;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+.link img {
+    width: 20px;
+
+}
+.link a {
+    font-size: 16px;
+    color: #ecebeb;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.link a:hover {
+    color: #f35200;
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../estilos/nosotros.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>Nosotros - WonderPaw</h1>
+    </header>
+
+    <section>
+        <h2>Nuestra Historia</h2>
+        <p>
+            WonderPaw es una empresa dedicada a proporcionar productos de alta calidad para mascotas. 
+            Desde nuestro inicio en 2022, nos hemos comprometido a ofrecer productos que promuevan la salud 
+            y felicidad de tus mascotas.
+        </p>
+    </section>
+
+    <section class="mission-statement">
+        <h2>Nuestra Misión</h2>
+        <p>
+            En WonderPaw, nos apasiona brindar a los dueños de mascotas las herramientas y recursos necesarios 
+            para cuidar y mimar a sus amigos peludos. Creemos que todas las mascotas merecen amor, atención y los 
+            mejores productos disponibles en el mercado.
+        </p>
+    </section>
+
+    <section>
+        <h2>Nuestro Equipo</h2>
+        <p>
+            Contamos con un equipo dedicado de expertos en cuidado animal, desde veterinarios hasta amantes de los animales, 
+            que trabajan juntos para garantizar que nuestros productos cumplan con los más altos estándares de calidad.
+        </p>
+
+        <form id="commentForm">
+            <h2>Deja un Comentario</h2>
+            <label for="name">Nombre:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="comment">Comentario:</label>
+            <textarea id="comment" name="comment" rows="4" required></textarea>
+
+            <button type="button" onclick="submitComment()">Enviar Comentario</button>
+        </form>
+
+        <!-- Sección de Comentarios -->
+        <div class="comments" id="commentsSection">
+            <h2>Comentarios</h2>
+            <!-- Los comentarios se mostrarán aquí dinámicamente con JavaScript -->
+        </div>
+    </section>
+
+    <!-- Botón para desplazamiento suave -->
+    <a href="#top" class="scroll-btn">Volver arriba</a>
+    <a href="indexprueba.html">Regresa a la página principal</a>
+    <script src="../js/nosotros.js">
+
+    </script>
+</body>
+</html>

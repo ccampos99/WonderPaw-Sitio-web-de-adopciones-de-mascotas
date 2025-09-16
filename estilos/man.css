@@ -1,0 +1,36 @@
+.content {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0px;
+}
+
+.container-carousel {
+    width: 700px;
+    height: 300px;
+    background-color: #e0e0e0;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.6);
+    overflow: hidden;
+
+}
+
+.carruseles {
+    width: 400%;
+    height: 100%;
+    display: flex;
+    transform: translateX(-66.6%);
+}
+
+.slider-section {
+    width: calc(100%/4);
+    height: 100%;
+
+}
+
+.slider-section img {
+    width: 700px;
+    height: 150%;
+    object-fit: cover;
+    
+}
